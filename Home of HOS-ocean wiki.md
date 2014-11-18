@@ -2,6 +2,12 @@
 
 Here is detailed the procedure to download and use HOS-ocean as well as the documentation of the current installation
 
+$$ x \le 0 $$
+
+\begin{equation}
+
+\end{equation}
+
 ## Overview
 
 HOS-ocean is available to download as a single program to compile and execute. This is written in Fortran language. 
