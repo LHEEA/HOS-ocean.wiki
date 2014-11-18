@@ -7,10 +7,6 @@ Here is detailed the procedure to download and use HOS-ocean as well as the docu
 HOS-ocean is available to download as a single program to compile and execute. This is written in Fortran language. 
 Basic outputs are: free surface elevation and potential, modal amplitudes...
 
-## Table of Contents
-
-{{toc}}
-
 ## Theory and references
 
 Any publication/report/... using HOS-ocean have to refer to the corresponding publications
