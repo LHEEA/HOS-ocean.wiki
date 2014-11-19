@@ -1,6 +1,23 @@
-HOS-ocean has been developed for command-line run with an input file containing all specifications needed
+HOS-ocean has been developed for command-line run with an input file containing all specifications needed.
 
-All output files will be created in a directory `Results` that has to be created before the run by the user
+All output files will be created in a directory `Results` that has to be created before the run by the user.
+
+## Important parameters (n1, n2, M, p1 and p2)
+
+At first, user has to set values of integers n1, n2, M, p1 and p2 in `variables_3D.f90`
+
+* For a 2D simulation, 
+	* Compile with n2=1 AND p2=1 to adjust the memory allocation to minimum
+	
+	* If partial dealiasing is used, compile with p1 set to maximal required value (total dealiasing is obtained with p1=M but it can be reduced if p1 is further set to a value below M
+
+* For a 3D simulation, 
+	* Compile with n2\=1 AND p2 set to required value
+	
+	* If partial dealiasing is used in x-direction, compile with p1 set to maximal required value (total dealiasing is obtained with p1=M but it can be reduced if p1 is further set to a value below M
+	
+	* If partial dealiasing is used in y-direction, compile with p2 set to maximal required value (total dealiasing is obtained with p2=M but it can be reduced if p2 is further set to a value below M
+
 
 ## Input file
 
