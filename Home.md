@@ -11,8 +11,31 @@ This wiki details the procedure to download and use HOS-ocean as well as the doc
 
 ### Overview
 
-HOS-ocean is available to download as a single program to compile and execute. This is written in Fortran language. 
+HOS-ocean is available to download as a single program to compile and execute. This is written in Fortran language. Developers are welcome to contribute.
 
-### License
+#### Reference
+
+**Any publication or report using HOS-ocean have to refer to the corresponding publications**
+
+* Ducrozet, G., Bonnefoy, F., Le Touzé, D., and Ferrant, P.: 3-D HOS simulations of extreme waves in open seas, _Nat. Hazards Earth Syst. Sci._, 7, 109-122, doi:10.5194/nhess-7-109-2007, 2007. [pdf](http://www.nat-hazards-earth-syst-sci.net/7/109/2007/nhess-7-109-2007.pdf)
+* Bonnefoy, F., Ducrozet, G., Le Touzé, D., Ferrant, P.: Time-domain simulation of nonlinear water waves using spectral methods. In _Advances in Numerical Simulation of Nonlinear Water Waves_, Vol. 11, Advances in Coastal and Ocean Engineering. World Scientific, 2009; 129–164. [google book](http://books.google.fr/books?hl=fr&lr=&id=zgFxwemuv08C&oi=fnd&pg=PA129&ots=26xCiZv-29&sig=bBwzBIz0Sz_jJPkdOQO6UMTViFw#v=onepage&q&f=false)
+
+#### License
 
 This program is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.
+
+**Main points** one has to remind **about this license**:
+* HOS-ocean is a free software. This means:
+    * the freedom to use it for any purpose,
+    * the freedom to change it to suit your needs,
+    * the freedom to share it with your friends and neighbors, and
+    * the freedom to share the changes you make.
+* GPL license uses concept of copyleft
+    * HOS-ocean stay a free software, no matter who changes or distributes the program
+    * if you release a modified version to the public in some way, the GPL requires you to make the modified source code available to the program's users, under the GPL.
+    * if you want to include HOS-ocean in your program and distribute it, your program must also be free software (with GPL or compatible license).
+* HOS-ocean may be released under another license for specific commercial softwares. Contact us for
+
+#### Download
+
+Download and cloning are available from the main GitHub page for HOS-ocean: [here](https://github.com/LHEEA/HOS-ocean)
