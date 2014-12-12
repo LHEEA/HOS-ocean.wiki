@@ -6,7 +6,7 @@ It is asked for *anyone* contributing to HOS core, i.e. following routines
 * `resol_HOS.f90`
 * `variables_3D.f90`
 * `filters.f90`
-* `Makefile`: especially compilation otpions
+* `Makefile`: especially compilation options
 
 to run the benchmark and ensure that results are not modified.
 
