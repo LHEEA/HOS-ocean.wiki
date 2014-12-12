@@ -29,7 +29,7 @@ The input file has the following form and is assumed to be named `input_HOS.dat`
 
 * i_case=1   : Starting from rest (useless for now)
 * i_case=2   : Progressive natural mode which has to be specified by hand in `initial_condition.f90`
-* i_case=21 : Standing natural mode which has to be specified by hand in `initial_condition.f90`
+* i_case=21  : Standing natural mode which has to be specified by hand in `initial_condition.f90`
 * i_case=3   : Irregular directional sea-state (linear) from spectrum defined as S(&omega;,&theta;)=F(&omega;).G(&theta;)
     * F(&omega;) is a JONSWAP spectrum
     * G(&theta;) is a directional function defined as G(&theta;) = 1/&beta; cos²(2&pi;&theta;/(4&beta;))
@@ -73,7 +73,7 @@ Typical post-processing will be provided in next future
 
 ### Description of kinematics inside fluid domain
 
-`modes_HOS_SWENS.dat`
+`modes_HOS_SWENSE.dat`
 
 Velocity field, pressure field...
 
