@@ -39,4 +39,5 @@ This program is free software: you can redistribute it and/or modify it under th
 #### Download
 
 Download of latest release version is available [here](https://github.com/LHEEA/HOS-ocean/releases).
+
 Developers are welcome to contribute, cloning is available from the main GitHub page for HOS-ocean: [here](https://github.com/LHEEA/HOS-ocean).
