@@ -67,26 +67,6 @@ The parameter `i_out_dim` specifies if output are dimensional(=1) or nondimensio
 * `probes.dat` gives the free surface elevation at specific location given in file `prob.inp`: i_prob=1
 * `phase_shift.dat` gives the phase shift between computed solution and reference Rienecker & Fenton solution: i_case=8x
 
-## Post-processing
-
-Typical post-processing will be provided in next future
-
-### Description of kinematics inside fluid domain
-
-`modes_HOS_SWENSE.dat`
-
-Velocity field, pressure field...
-
-SWENS method...
-
-Reference
-
-### Analysis of wavefield
-
-TO COME
-
-Wave-by-wave analysis, statistics about the computed wavefield...
-
 ## Examples
 
-Some input files examples will be provided
+An input file example is provided with the source code.
