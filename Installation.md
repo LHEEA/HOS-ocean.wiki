@@ -16,7 +16,9 @@ Intel Fortran compiler ifort have been tested and may be used with the following
 
 ## Windows environment
 
-Description of compilation, linking... with Windows environment will be completed later.
+#### Microsoft Visual Studio 
+
+Compiling HOS-ocean in Windows environment with Microsoft Visual Studio has been done with the x64 Platform and an extended 'Stack Reserve Size' and 'Stack Commit Size'(> Configuration Properties > Linker > System).
 
 ## External libraries
 
@@ -31,4 +33,4 @@ The location of the compiled libraries have to be specified in the `Makefile` un
 
 ### Windows users and other platforms
 
-To be completed
+The Intel Math Kernel Library needs to be used in a sequential mode. (> Configuration Properties > Fortran > Libraries)
