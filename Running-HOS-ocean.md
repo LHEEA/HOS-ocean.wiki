@@ -2,6 +2,9 @@ HOS-ocean has been developed for command-line run with an input file containing 
 
 All output files will be created in a directory `Results` that has to be created before the run by the user.
 
+For Visual Studio users, the file 'input_HOS.dat' and the '.cof' file need to be placed on the same folder as the Visual Studio project.
+
+
 ## Important parameters (n1, n2, M, p1 and p2)
 
 At first, user has to set values of integers n1, n2, M, p1 and p2 in `variables_3D.f90`
