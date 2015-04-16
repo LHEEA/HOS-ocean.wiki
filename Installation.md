@@ -16,6 +16,11 @@ Intel Fortran compiler ifort have been tested and may be used with the following
 
 ## Windows environment
 
+#### Intel Fortran compiler (ifort)
+
+Intel Fortran compiler ifort have been tested and may be used with the following adjustment (due to non-standard random number generation). In file `initial_condition.f90` a USE statement has to be added at the beginning of module:
+> USE IFPORT, only:RAND
+
 #### Microsoft Visual Studio 
 
 Compiling HOS-ocean in Windows environment with Microsoft Visual Studio has been done with the x64 Platform and an extended 'Stack Reserve Size' and 'Stack Commit Size'(> Configuration Properties > Linker > System).
