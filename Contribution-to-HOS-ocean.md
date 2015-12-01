@@ -28,4 +28,4 @@ The program is executed in command line.
 
 TO BE COMPLETED
 
-[![Analytics](https://ga-beacon.appspot.com/UA-70766250-3/your-repo/wiki-contribution?pixel)](https://github.com/igrigorik/ga-beacon)
+![Analytics](https://ga-beacon.appspot.com/UA-70766250-3/HOS-ocean/wiki-contribution?pixel)
