@@ -40,4 +40,4 @@ The location of the compiled libraries have to be specified in the `Makefile` un
 
 The Intel Math Kernel Library needs to be used in a sequential mode. (> Configuration Properties > Fortran > Libraries)
 
-[![Analytics](https://ga-beacon.appspot.com/UA-70766250-3/your-repo/wiki-installation?pixel)](https://github.com/igrigorik/ga-beacon)
+![Analytics](https://ga-beacon.appspot.com/UA-70766250-3/HOS-ocean/wiki-installation?pixel)
