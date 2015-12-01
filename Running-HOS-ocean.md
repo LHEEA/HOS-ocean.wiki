@@ -74,4 +74,4 @@ The parameter `i_out_dim` specifies if output are dimensional(=1) or nondimensio
 
 An input file example is provided with the source code.
 
-[![Analytics](https://ga-beacon.appspot.com/UA-70766250-3/your-repo/wiki-running?pixel)](https://github.com/igrigorik/ga-beacon)
+![Analytics](https://ga-beacon.appspot.com/UA-70766250-3/HOS-ocean/wiki-running?pixel)
