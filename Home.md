@@ -42,4 +42,4 @@ Download of latest release version is available [here](https://github.com/LHEEA/
 
 Developers are welcome to contribute, cloning is available from the main GitHub page for HOS-ocean: [here](https://github.com/LHEEA/HOS-ocean).
 
-[![Analytics](https://ga-beacon.appspot.com/UA-70766250-3/your-repo/wiki-main?pixel)](https://github.com/igrigorik/ga-beacon)
+[![Analytics](https://ga-beacon.appspot.com/UA-70766250-3/your-repo/wiki-main)](https://github.com/igrigorik/ga-beacon)
