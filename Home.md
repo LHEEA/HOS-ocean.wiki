@@ -17,8 +17,9 @@ HOS-ocean is available to download as a single program to compile and execute. T
 
 **Any publication or report using HOS-ocean have to refer to the corresponding publications**
 
-* Ducrozet, G., Bonnefoy, F., Le Touzé, D., and Ferrant, P.: 3-D HOS simulations of extreme waves in open seas, _Nat. Hazards Earth Syst. Sci._, 7, 109-122, 2007; doi:10.5194/nhess-7-109-2007. [pdf](http://www.nat-hazards-earth-syst-sci.net/7/109/2007/nhess-7-109-2007.pdf)
-* Bonnefoy, F., Ducrozet, G., Le Touzé, D., Ferrant, P.: Time-domain simulation of nonlinear water waves using spectral methods. In _Advances in Numerical Simulation of Nonlinear Water Waves_, Vol. 11, Advances in Coastal and Ocean Engineering. World Scientific, 2009; 129–164. [google book](http://books.google.fr/books?hl=fr&lr=&id=zgFxwemuv08C&oi=fnd&pg=PA129&ots=26xCiZv-29&sig=bBwzBIz0Sz_jJPkdOQO6UMTViFw#v=onepage&q&f=false)
+* Ducrozet G., Bonnefoy F., Le Touzé D. and Ferrant P. : HOS-ocean: Open-source solver for nonlinear waves in open ocean based on High-Order Spectral method. Comp. Phys. Comm., 2016; [doi:10.1016/j.cpc.2016.02.017](http://dx.doi.org/10.1016/j.cpc.2016.02.017)
+* Ducrozet, G., Bonnefoy, F., Le Touzé, D., and Ferrant, P.: 3-D HOS simulations of extreme waves in open seas, _Nat. Hazards Earth Syst. Sci._, 7, 109-122, 2007; [doi:10.5194/nhess-7-109-2007](http://dx.doi.org/10.5194/nhess-7-109-2007). [pdf](http://www.nat-hazards-earth-syst-sci.net/7/109/2007/nhess-7-109-2007.pdf)
+* Bonnefoy, F., Ducrozet, G., Le Touzé, D., Ferrant, P.: Time-domain simulation of nonlinear water waves using spectral methods. In _Advances in Numerical Simulation of Nonlinear Water Waves_, Vol. 11, Advances in Coastal and Ocean Engineering. World Scientific, 2009; 129–164; [doi:10.1142/9789812836502_0004](http://dx.doi.org/10.1142/9789812836502_0004). [google book](http://books.google.fr/books?hl=fr&lr=&id=zgFxwemuv08C&oi=fnd&pg=PA129&ots=26xCiZv-29&sig=bBwzBIz0Sz_jJPkdOQO6UMTViFw#v=onepage&q&f=false)
 
 #### License
 
