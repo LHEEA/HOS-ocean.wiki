@@ -43,4 +43,10 @@ Download of latest release version is available [here](https://github.com/LHEEA/
 
 Developers are welcome to contribute, cloning is available from the main GitHub page for HOS-ocean: [here](https://github.com/LHEEA/HOS-ocean).
 
+#### Supplementary information
+
+Note that a Numerical Wave Tank based on the HOS method, namely HOS-NWT, is also available [here](https://github.com/LHEEA/HOS-NWT/wiki).
+
+It is dedicated to the generation and propagation of highly non-linear wave fields in wave basins. The proposed model reproduce all features of an ocean wave basin: directional wavemaker, reflective walls and absorbing beach.
+
 ![Analytics](https://ga-beacon.appspot.com/UA-70766250-3/HOS-ocean/wiki-main?pixel)
