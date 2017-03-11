@@ -26,8 +26,6 @@ At first, user has to set values of integers `n1`, `n2`, `M`, `p1` and `p2` in `
 
 The input file has the following form and is assumed to be named `input_HOS.dat`
 
-![input file](http://i.imgur.com/xsNJz6W.png?1)
-
     Choice of computed case      :: i_case           :: 3
     --- Geometry of the horizontal domain
     Length in x-direction        :: xlen             :: 80.0
