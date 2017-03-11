@@ -10,12 +10,12 @@ For Visual Studio users, the file `input_HOS.dat` and the `.cof` file need to be
 At first, user has to set values of integers `n1`, `n2`, `M`, `p1` and `p2` in `variables_3D.f90`
 
 * For a 2D simulation, 
-	* Compile with n2=1 AND p2=1 to adjust the memory allocation to minimum
+	* Compile with `n2=1` `AND` `p2=1` to adjust the memory allocation to minimum
 	
 	* If partial dealiasing is used, compile with `p1` set to maximal required value (total dealiasing is obtained with `p1=M` but it can be reduced if `p1` is further set to a value below `M`
 
 * For a 3D simulation, 
-	* Compile with `n2\=1` AND `p2` set to required value
+	* Compile with `n2\=1` `AND` `p2` set to required value
 	
 	* If partial dealiasing is used in x-direction, compile with `p1` set to maximal required value (total dealiasing is obtained with `p1=M` but it can be reduced if `p1` is further set to a value below `M`
 	
