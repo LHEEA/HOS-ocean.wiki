@@ -23,6 +23,7 @@ Intel Fortran compiler ifort have been tested and may be used with the following
 
 #### Microsoft Visual Studio 
 
+To compile a Fortran project with Visual Studio, you first have to create a Visual studio project and to add all the source files to the project (all the files in the "source" folder (except the benchmark folder which has to be used separately)).
 Compiling HOS-ocean in Windows environment with Microsoft Visual Studio has been done with the x64 Platform and an extended 'Stack Reserve Size' and 'Stack Commit Size'(> Configuration Properties > Linker > System).
 
 ## External libraries
