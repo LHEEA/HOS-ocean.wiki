@@ -66,6 +66,10 @@ The input file has the following form and is assumed to be named `input_HOS.dat`
     * Bilinear or bicubic interpolation to go from S(f,&theta;) to S(k<sub>x</sub>,k<sub>y</sub>)
 * `i_case=32` : Irregular directional sea-state (linear) from previous HOS-ocean simulation
     * Temporal surface quantities are read from a file named `3d_ini.dat`
+    * The file 3d_ini.dat should have the same structure as the classical output of the free surface information of HOS, namely 3d.dat. 
+    * The only difference is that it should contain only one time-step (in addition to the classical header). For this time step, you should have two columns containing for this time step the free surface elevation and the free surface velocity potential. 
+    * For exact description, see in the file initial_condition.f90 the subroutine initiate_irreg_i.
+
 * `i_case=8x` : Nonlinear regular wave from stream function theory
     * `x=[09,1,2,3,4]`
     * `ka=0.x` => For instance `i_case=82` means `ka=0.2`
